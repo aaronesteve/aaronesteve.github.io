@@ -485,6 +485,80 @@
     line-height: 1.6;
   }
 
+  /* AGENDA */
+  .agenda-subhead {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+
+  .agenda-list { margin-bottom: 5rem; }
+
+  .agenda-row {
+    display: grid;
+    grid-template-columns: 8rem 1fr auto;
+    gap: 2rem;
+    align-items: baseline;
+    padding: 1.6rem 0;
+    border-top: 0.5px solid var(--rule);
+  }
+  .agenda-row:last-child { border-bottom: 0.5px solid var(--rule); }
+
+  .agenda-day {
+    display: block;
+    font-family: var(--serif);
+    font-size: 2rem;
+    font-weight: 200;
+    line-height: 1;
+    color: var(--ink);
+  }
+
+  .agenda-month {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+  }
+
+  .agenda-title {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    font-weight: 300;
+    line-height: 1.3;
+    color: var(--ink);
+    margin-bottom: 0.2rem;
+  }
+
+  .agenda-place {
+    font-size: 0.82rem;
+    color: var(--ink-mid);
+    line-height: 1.6;
+  }
+
+  .agenda-tag {
+    font-size: 0.6rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  #agenda-past .agenda-title,
+  #agenda-past .agenda-day { color: var(--ink-mid); }
+
+  .highlights-block { margin-bottom: 5rem; }
+
+  @media (max-width: 768px) {
+    .agenda-row { grid-template-columns: 5.5rem 1fr; gap: 1rem 1.2rem; }
+    .agenda-tag { grid-column: 2; text-align: left; }
+  }
+
   /* COMMISSIONS */
   .commissions-wrap {
     display: grid;
@@ -1347,41 +1421,119 @@
 </section>
 </div>
 
-<!-- HIGHLIGHTS -->
+<!-- HIGHLIGHTS / AGENDA -->
 <div class="tab-panel" id="tab-highlights">
 <section id="highlights">
   <p class="section-label">News &amp; highlights</p>
-  <div class="highlights-grid">
-    <div class="highlight-item">
-      <p class="highlight-tag">Upcoming premiere</p>
-      <h3 class="highlight-title">8 comentarios</h3>
-      <p class="highlight-detail">For wind quintet & accordion - 18.12.26 - Lisboa</p>
+
+  <div id="agenda-upcoming">
+    <p class="agenda-subhead">Upcoming</p>
+    <div class="agenda-list">
+
+      <div class="agenda-row" data-end="2026-12-18">
+        <div class="agenda-date">
+          <span class="agenda-day">18</span>
+          <span class="agenda-month">Dec 2026</span>
+        </div>
+        <div>
+          <h3 class="agenda-title">8 comentarios</h3>
+          <p class="agenda-place">For wind quintet &amp; accordion · Lisboa</p>
+        </div>
+        <span class="agenda-tag">Premiere</span>
+      </div>
+
+      <div class="agenda-row" data-end="2027-01-12">
+        <div class="agenda-date">
+          <span class="agenda-day">12</span>
+          <span class="agenda-month">Jan 2027</span>
+        </div>
+        <div>
+          <h3 class="agenda-title">Les nuits électriques</h3>
+          <p class="agenda-place">Original score for the silent black-and-white short film · Cinema Batalha, Porto</p>
+        </div>
+        <span class="agenda-tag">Premiere · Film score</span>
+      </div>
+
+      <div class="agenda-row" data-end="2027-02-21">
+        <div class="agenda-date">
+          <span class="agenda-day">21</span>
+          <span class="agenda-month">Feb 2027</span>
+        </div>
+        <div>
+          <h3 class="agenda-title">Leiria City International Composition Competition</h3>
+          <p class="agenda-place">Final · Leiria</p>
+        </div>
+        <span class="agenda-tag">Competition</span>
+      </div>
+
+      <div class="agenda-row" data-end="2027-03-21">
+        <div class="agenda-date">
+          <span class="agenda-day">20–21</span>
+          <span class="agenda-month">Mar 2027</span>
+        </div>
+        <div>
+          <h3 class="agenda-title">We Will Be The Many</h3>
+          <p class="agenda-place">Micro-opera · Antwerp</p>
+        </div>
+        <span class="agenda-tag">Premiere</span>
+      </div>
+
+      <div class="agenda-row" data-end="2027-04-10">
+        <div class="agenda-date">
+          <span class="agenda-day">9–10</span>
+          <span class="agenda-month">Apr 2027</span>
+        </div>
+        <div>
+          <h3 class="agenda-title">We Will Be The Many</h3>
+          <p class="agenda-place">Micro-opera · Sala Joaquín Rodrigo, Palau de la Música, València</p>
+        </div>
+        <span class="agenda-tag">Performance</span>
+      </div>
+
+      <div class="agenda-row" data-end="2027-05-08">
+        <div class="agenda-date">
+          <span class="agenda-day">7–8</span>
+          <span class="agenda-month">May 2027</span>
+        </div>
+        <div>
+          <h3 class="agenda-title">We Will Be The Many</h3>
+          <p class="agenda-place">Micro-opera · Teatro Casa das Artes, Vila Nova de Famalicão</p>
+        </div>
+        <span class="agenda-tag">Performance</span>
+      </div>
+
     </div>
-    <div class="highlight-item">
-      <p class="highlight-tag">Commission · Portugal</p>
-      <h3 class="highlight-title">manual para un fama</h3>
-      <p class="highlight-detail">Commissioned work for ensemble Orbis · Projeto DME</p>
+  </div>
+
+  <div class="highlights-block">
+    <p class="agenda-subhead">Highlights</p>
+    <div class="highlights-grid">
+      <div class="highlight-item">
+        <p class="highlight-tag">Award</p>
+        <h3 class="highlight-title">Folefest Accordion Composition Competition - IX edition</h3>
+        <p class="highlight-detail">3rd Place</p>
+      </div>
+      <div class="highlight-item">
+        <p class="highlight-tag">Commission · Portugal</p>
+        <h3 class="highlight-title">manual para un fama</h3>
+        <p class="highlight-detail">Commissioned work for ensemble Orbis · Projeto DME</p>
+      </div>
+      <div class="highlight-item">
+        <p class="highlight-tag">NEW RELEASE</p>
+        <h3 class="highlight-title">Sonder (2026)</h3>
+        <p class="highlight-detail">For orchestra — <a href="https://soundcloud.com/aaron-esteve-795475185/sonder-2026-orquestra" target="_blank" style="color:var(--accent); text-decoration:none;">Listen on SoundCloud →</a></p>
+      </div>
+      <div class="highlight-item">
+        <p class="highlight-tag">Festival</p>
+        <h3 class="highlight-title">22a Mostra Sonora de Sueca</h3>
+        <p class="highlight-detail">Featured composer</p>
+      </div>
     </div>
-    <div class="highlight-item">
-      <p class="highlight-tag">Award</p>
-      <h3 class="highlight-title">Folefest Accordion Composition Competition - IX edition</h3>
-      <p class="highlight-detail">3rd Place</p>
-    </div>
-    <div class="highlight-item">
-      <p class="highlight-tag">UPCOMING PROJECT</p>
-      <h3 class="highlight-title">We Will Be The Many</h3>
-      <p class="highlight-detail">Micro-opera featured in Antwerp · València · Porto</p>
-    </div>
-    <div class="highlight-item">
-      <p class="highlight-tag">Festival</p>
-      <h3 class="highlight-title">22a Mostra Sonora de Sueca</h3>
-      <p class="highlight-detail">Featured composer</p>
-    </div>
-    <div class="highlight-item">
-      <p class="highlight-tag">NEW RELEASE</p>
-      <h3 class="highlight-title">Sonder (2026)</h3>
-      <p class="highlight-detail">For orchestra — <a href="https://soundcloud.com/aaron-esteve-795475185/sonder-2026-orquestra" target="_blank" style="color:var(--accent); text-decoration:none;">Listen on SoundCloud →</a></p>
-    </div>
+  </div>
+
+  <div id="agenda-past" hidden>
+    <p class="agenda-subhead">Past events</p>
+    <div class="agenda-list"></div>
   </div>
 </section>
 </div>
@@ -1561,6 +1713,24 @@ function handleSubmit(e) {
   window.location.href = mailto;
   document.getElementById('form-msg').style.display = 'block';
 }
+
+// Agenda: moves past events to "Past events" automatically
+function sortAgenda() {
+  const upcoming = document.getElementById('agenda-upcoming');
+  const past = document.getElementById('agenda-past');
+  if (!upcoming || !past) return;
+  const pastList = past.querySelector('.agenda-list');
+  const now = new Date();
+
+  upcoming.querySelectorAll('.agenda-row').forEach(row => {
+    const end = new Date(row.dataset.end + 'T23:59:59');
+    if (end < now) pastList.prepend(row);
+  });
+
+  past.hidden = pastList.children.length === 0;
+  upcoming.hidden = upcoming.querySelectorAll('.agenda-row').length === 0;
+}
+document.addEventListener('DOMContentLoaded', sortAgenda);
 
 // Also update the commissions "Get in touch" button
 document.addEventListener('DOMContentLoaded', () => {
